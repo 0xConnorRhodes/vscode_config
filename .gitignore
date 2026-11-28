@@ -1,0 +1,22 @@
+# allowlist: ignore everything, then opt in to real user config
+/*
+
+!/.gitignore
+!/.githooks/
+!/justfile
+!/extensions.txt
+!/settings.json
+!/keybindings.json
+!/tasks.json
+!/snippets/
+!/prompts/
+
+# profiles: only config files, not per-profile state
+!/profiles/
+/profiles/*/*
+!/profiles/*/settings.json
+!/profiles/*/keybindings.json
+!/profiles/*/tasks.json
+!/profiles/*/snippets/
+
+.DS_Store
